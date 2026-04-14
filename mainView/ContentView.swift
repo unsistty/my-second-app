@@ -1,6 +1,7 @@
 import SwiftUI
 
 // 1. 이름 통일 (OceanRoute)
+// 하이
 enum OceanRoute: Hashable {
     case breath
     case end
